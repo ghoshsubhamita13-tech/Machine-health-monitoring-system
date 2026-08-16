@@ -117,38 +117,9 @@ An important feature of the system is that temperature and vibration can only wo
 
 For example, even if power consumption is normal, excessive temperature or vibration can change the machine status to RECHECK or CRITICAL.
 
-┌─────────────────── INPUT PARAMETERS ───────────────────┐
-│                                                        │
-│  Temperature    Vibration    Current    Voltage       │
-│      │             │            │          │           │
-└──────┼─────────────┼────────────┼──────────┼───────────┘
-       │             │            │          │
-       └─────────────┴────────────┴──────────┘
-                         │
-                         ▼
-                  ┌─────────────┐
-                  │ Arduino Uno │
-                  └──────┬──────┘
-                         │
-                         ▼
-                  ┌─────────────┐
-                  │   Calculate │
-                  │ Power = V×I │
-                  └──────┬──────┘
-                         │
-                         ▼
-                  ┌─────────────┐
-                  │Health Status│
-                  │   Analysis  │
-                  └──────┬──────┘
-                         │
-              ┌──────────┼──────────┐
-              ▼          ▼          ▼
-          EFFICIENT    RECHECK    CRITICAL
-              │          │          │
-              ▼          ▼          ├── Red LED ON
-         Green LED    Yellow LED    └── Buzzer ON
-            ON           ON
+<img width="1160" height="772" alt="image" src="https://github.com/user-attachments/assets/598ada08-2dd2-4bcc-9615-6c16feddf3d6" />
+
+
 ---
 
 🚦 Output Indications
